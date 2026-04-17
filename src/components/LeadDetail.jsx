@@ -1,4 +1,4 @@
-import { X, Phone, Mail, MapPin, ExternalLink, MessageCircle, Calendar, Star, Tag, User, Clock } from 'lucide-react';
+import { X, Phone, Mail, MapPin, MessageCircle, Calendar, Tag, Clock } from 'lucide-react';
 
 function SeverityBadge({ severity }) {
   const map = {
@@ -202,13 +202,6 @@ export default function LeadDetail({ lead, onClose }) {
                   <div style={{ fontSize: 11, color: 'var(--text-muted)' }}>Thread #{lead.threadId}</div>
                 </div>
               </div>
-              <a href={lead.sourceUrl} target="_blank" rel="noreferrer" style={{
-                display: 'flex', alignItems: 'center', gap: 4,
-                fontSize: 11, color: '#0369a1', textDecoration: 'none',
-                background: 'var(--primary)', padding: '4px 10px', borderRadius: 6,
-              }}>
-                <ExternalLink size={10} /> View Forum
-              </a>
             </div>
             <div style={{
               marginTop: 10, padding: '8px 10px',
