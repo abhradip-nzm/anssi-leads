@@ -1,4 +1,5 @@
-import { Activity, Users, Globe, BarChart2, Settings, RefreshCw, Zap } from 'lucide-react';
+import { Activity, Users, Globe, BarChart2, Settings, RefreshCw } from 'lucide-react';
+import anssiLogo from '../assets/anssi-logo.png';
 
 const navItems = [
   { id: 'dashboard', label: 'Dashboard', icon: BarChart2 },
@@ -24,19 +25,7 @@ export default function Sidebar({ active, onNav }) {
         padding: '24px 20px 20px',
         borderBottom: '1px solid var(--border)',
       }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <div style={{
-            width: 36, height: 36, borderRadius: 10,
-            background: 'var(--primary)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-          }}>
-            <Zap size={18} color="#0369a1" />
-          </div>
-          <div>
-            <div style={{ fontWeight: 700, fontSize: 15, color: 'var(--text-primary)', lineHeight: 1.2 }}>Anssi</div>
-            <div style={{ fontSize: 10, color: 'var(--text-muted)', fontWeight: 500, letterSpacing: '0.05em' }}>LEAD INTELLIGENCE</div>
-          </div>
-        </div>
+        <img src={anssiLogo} alt="Anssi Wellness" style={{ height: 48, width: 'auto', display: 'block' }} />
       </div>
 
       {/* Crawl Status Badge */}
